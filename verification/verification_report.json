@@ -1,0 +1,20 @@
+{
+  "app_name": "test-counter",
+  "timestamp": "2026-05-23T00:27:52Z",
+  "result": "PASS",
+  "page_loaded": true,
+  "title": "test-counter",
+  "title_exists": true,
+  "console_errors": [],
+  "console_error_count": 0,
+  "page_errors": [],
+  "page_error_count": 0,
+  "start_button_clicked": "not found",
+  "post_click_console_errors": [],
+  "post_click_page_errors": [],
+  "desktop_screenshot": "/Users/agent/claude-agents/projects/test-counter/verification/desktop.png",
+  "mobile_screenshot": "/Users/agent/claude-agents/projects/test-counter/verification/mobile.png",
+  "screenshot_path": "/Users/agent/claude-agents/projects/test-counter/verification/desktop.png",
+  "warnings": [],
+  "smoke_issues": []
+}

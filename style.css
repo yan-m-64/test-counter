@@ -1,0 +1,117 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a2e;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.calculator {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+#display {
+  background: #0f3460;
+  color: #e2e8f0;
+  font-family: 'Courier New', monospace;
+  font-size: 2rem;
+  text-align: right;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  min-height: 64px;
+  word-break: break-all;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 18px 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.08s ease, opacity 0.08s ease;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.93);
+  opacity: 0.85;
+}
+
+.btn-digit {
+  background: #1a1a4e;
+  color: #e2e8f0;
+}
+
+.btn-digit:hover {
+  background: #252575;
+}
+
+.btn-op {
+  background: #533483;
+  color: #e2e8f0;
+}
+
+.btn-op:hover {
+  background: #6b44a8;
+}
+
+.btn-clear {
+  background: #c0392b;
+  color: #fff;
+}
+
+.btn-clear:hover {
+  background: #e74c3c;
+}
+
+.btn-equals {
+  background: #e94560;
+  color: #fff;
+}
+
+.btn-equals:hover {
+  background: #ff6b8a;
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+  .calculator {
+    width: 95vw;
+    padding: 14px;
+  }
+
+  .btn {
+    padding: 15px 6px;
+    font-size: 1rem;
+  }
+
+  #display {
+    font-size: 1.6rem;
+  }
+}
